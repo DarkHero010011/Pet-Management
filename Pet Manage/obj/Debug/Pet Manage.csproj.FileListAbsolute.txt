@@ -1,0 +1,12 @@
+C:\Users\D4rk H3r0\source\repos\Pet Manage\Pet Manage\bin\Debug\Pet Manage.exe.config
+C:\Users\D4rk H3r0\source\repos\Pet Manage\Pet Manage\bin\Debug\Pet Manage.exe
+C:\Users\D4rk H3r0\source\repos\Pet Manage\Pet Manage\bin\Debug\Pet Manage.pdb
+C:\Users\D4rk H3r0\source\repos\Pet Manage\Pet Manage\obj\Debug\Pet Manage.csproj.AssemblyReference.cache
+C:\Users\D4rk H3r0\source\repos\Pet Manage\Pet Manage\obj\Debug\Pet_Manage.Properties.Resources.resources
+C:\Users\D4rk H3r0\source\repos\Pet Manage\Pet Manage\obj\Debug\Pet Manage.csproj.GenerateResource.cache
+C:\Users\D4rk H3r0\source\repos\Pet Manage\Pet Manage\obj\Debug\Pet Manage.csproj.CoreCompileInputs.cache
+C:\Users\D4rk H3r0\source\repos\Pet Manage\Pet Manage\obj\Debug\Pet Manage.exe
+C:\Users\D4rk H3r0\source\repos\Pet Manage\Pet Manage\obj\Debug\Pet Manage.pdb
+C:\Users\D4rk H3r0\source\repos\Pet Manage\Pet Manage\obj\Debug\Pet Manage.exe.config
+C:\Users\D4rk H3r0\source\repos\Pet Manage\Pet Manage\obj\Debug\Pet_Manage.frmResult.resources
+C:\Users\D4rk H3r0\source\repos\Pet Manage\Pet Manage\obj\Debug\Pet_Manage.frmLogin.resources
